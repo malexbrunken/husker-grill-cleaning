@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { OMAHA_FAQS, OmahaServicesPage } from "@/components/OmahaServicesPage";
+import { cityPlace } from "@/lib/places";
 import { documentTitle } from "@/lib/seo";
 import { businessId, site } from "@/lib/site";
 
@@ -70,7 +71,7 @@ function OmahaJsonLd() {
       name: site.name,
       url: site.domain,
     },
-    about: { "@id": businessId },
+    about: [cityPlace("Omaha"), { "@id": businessId }],
   };
 
   const breadcrumb = {

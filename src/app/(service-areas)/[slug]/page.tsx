@@ -27,6 +27,12 @@ import {
   brandPricingCardOffers,
   getBrandPricingCard,
 } from "@/lib/brand-pricing-card";
+import {
+  aboutCityPlace,
+  areaServedPlaces,
+  nebraskaPlace,
+  omahaAndLincolnPlaces,
+} from "@/lib/places";
 import { businessId, repairPricingDescription, repairSchemaOffers, site } from "@/lib/site";
 
 type PageProps = {
@@ -183,6 +189,7 @@ function AreaJsonLd({ slug }: { slug: string }) {
               name: site.name,
               url: site.domain,
             },
+            about: aboutCityPlace(area.city),
           }),
         }}
       />
@@ -197,10 +204,7 @@ function AreaJsonLd({ slug }: { slug: string }) {
             serviceType: "Mobile grill cleaning and repair",
             description,
             provider: { "@id": businessId },
-            areaServed: [
-              { "@type": "City", name: area.city },
-              { "@type": "City", name: area.metro },
-            ],
+            areaServed: areaServedPlaces(area.city, area.metro),
             offers: [
               {
                 "@type": "Offer",
@@ -292,11 +296,7 @@ function BrandJsonLd({ slug }: { slug: string }) {
     serviceType: `${brand.name} mobile grill cleaning and repair`,
     description: direct,
     provider: { "@id": businessId },
-    areaServed: [
-      { "@type": "City", name: "Omaha" },
-      { "@type": "City", name: "Lincoln" },
-      { "@type": "State", name: "Nebraska" },
-    ],
+    areaServed: [...omahaAndLincolnPlaces(), nebraskaPlace()],
     brand: { "@type": "Brand", name: brand.name },
     offers: pricingCard
       ? brandPricingCardOffers(pricingCard, pageUrl)
