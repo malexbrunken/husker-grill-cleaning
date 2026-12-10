@@ -1,3 +1,4 @@
+import { cityPlace } from "@/lib/places";
 import { servedCities } from "@/lib/service-areas";
 import {
   businessId,
@@ -33,11 +34,7 @@ export function JsonLd() {
       latitude: site.geo.latitude,
       longitude: site.geo.longitude,
     },
-    areaServed: servedCities().map((city) => ({
-      "@type": "City",
-      name: city.name,
-      containedInPlace: { "@type": "State", name: city.regionName },
-    })),
+    areaServed: servedCities().map((city) => cityPlace(city.name)),
     sameAs: [
       site.google.profileUrl,
       site.social.facebook,

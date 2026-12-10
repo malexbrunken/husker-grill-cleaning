@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { GrillRepairsPage, REPAIR_FAQS } from "@/components/GrillRepairsPage";
 import { documentTitle } from "@/lib/seo";
+import { omahaAndLincolnPlaces } from "@/lib/places";
 import {
   businessId,
   repairRateSummary,
@@ -88,10 +89,7 @@ function RepairJsonLd() {
     serviceType: "Grill repair",
     description,
     provider: { "@id": businessId },
-    areaServed: [
-      { "@type": "City", name: "Omaha", containedInPlace: { "@type": "State", name: "Nebraska" } },
-      { "@type": "City", name: "Lincoln", containedInPlace: { "@type": "State", name: "Nebraska" } },
-    ],
+    areaServed: omahaAndLincolnPlaces(),
     offers: repairSchemaOffers(`${site.domain}${path}`),
     brand: [{ "@type": "Brand", name: "Weber" }, { "@type": "Brand", name: "Traeger" }],
   };
