@@ -1,5 +1,9 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import {
+  WINTER_SCHEDULE_FAQS,
+  WinterSchedulePage,
+} from "@/components/WinterSchedulePage";
+import { ONLINE_SCHEDULING_ENABLED, site } from "@/lib/site";
 
 const PERKS = [
   "No payment due today",
@@ -95,7 +99,7 @@ const NEED = [
   },
 ] as const;
 
-export const SCHEDULE_FAQS = [
+const ONLINE_SCHEDULE_FAQS = [
   {
     q: "Do I need to be home during the appointment?",
     a: "No. As long as we can reach the grill without going through the house and have access to a working outlet, you can go about your day.",
@@ -133,7 +137,15 @@ function BookLink({
   );
 }
 
+export const SCHEDULE_FAQS = ONLINE_SCHEDULING_ENABLED
+  ? ONLINE_SCHEDULE_FAQS
+  : WINTER_SCHEDULE_FAQS;
+
 export function SchedulePage() {
+  if (!ONLINE_SCHEDULING_ENABLED) {
+    return <WinterSchedulePage />;
+  }
+
   return (
     <div className="sch-page">
       {/* Hero */}

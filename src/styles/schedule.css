@@ -496,6 +496,77 @@
   color: #f0d78c;
 }
 
+/* Winter off-season scheduling */
+.sch-winter-hero .sch-lede {
+  max-width: 58ch;
+}
+
+.sch-winter-contact {
+  margin: 1.75rem auto 0;
+  max-width: 640px;
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.2rem 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  text-align: left;
+}
+
+.sch-winter-contact p {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.sch-winter-contact span {
+  color: #d4af37;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sch-winter-contact a,
+.sch-winter-contact strong {
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 700;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.sch-winter-contact a:hover,
+.sch-winter-contact a:focus-visible {
+  color: #f0d78c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sch-winter-steps {
+  margin-top: 1.5rem;
+  max-width: 760px;
+}
+
+.sch-closing .sch-hero-actions {
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 640px) {
+  .sch-winter-contact p {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .sch-hero-actions .btn-prestige,
+  .sch-hero-actions .btn-outline-light,
+  .sch-way-cta {
+    width: 100%;
+  }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .sch-ways-grid,
