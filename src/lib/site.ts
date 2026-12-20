@@ -70,8 +70,9 @@ export const site = {
 } as const;
 
 /**
- * Flip to true in the spring to restore the Housecall Pro booking page on /schedule.
- * While false, /schedule asks visitors to call, text, or email.
+ * Flip to true in the spring to restore Housecall Pro booking on /schedule
+ * and on the brand-page booking buttons. While false, those buttons go to
+ * /schedule, which asks visitors to call, text, or email.
  */
 export const ONLINE_SCHEDULING_ENABLED = false;
 

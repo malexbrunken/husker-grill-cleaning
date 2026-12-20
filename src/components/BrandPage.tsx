@@ -11,7 +11,14 @@ import {
   grillBrands,
   type GrillBrand,
 } from "@/lib/grill-brands";
-import { grateSchedulingNote, repairPricingDescription, repairRateSummary, site } from "@/lib/site";
+import { SchedulingCtaLink } from "@/components/SchedulingCtaLink";
+import {
+  ONLINE_SCHEDULING_ENABLED,
+  grateSchedulingNote,
+  repairPricingDescription,
+  repairRateSummary,
+  site,
+} from "@/lib/site";
 
 const CITIES = ["Omaha", "Lincoln"] as const;
 
@@ -30,14 +37,9 @@ function HeroDetails({
       </div>
 
       <div className="bp-hero-actions">
-        <a
-          className="btn-primary"
-          href={site.bookingUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <SchedulingCtaLink className="btn-primary">
           Book {brand.name} Service
-        </a>
+        </SchedulingCtaLink>
         <a className="btn-secondary" href={`tel:${site.phoneTel}`}>
           Call {site.phoneDisplay}
         </a>
@@ -443,14 +445,9 @@ export function BrandPage({ brand }: { brand: GrillBrand }) {
             work.
           </p>
           <div className="bp-hero-actions">
-            <a
-              className="btn-primary"
-              href={site.bookingUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Schedule online
-            </a>
+            <SchedulingCtaLink className="btn-primary">
+              {ONLINE_SCHEDULING_ENABLED ? "Schedule online" : "Schedule service"}
+            </SchedulingCtaLink>
             <Link className="btn-secondary" href="/schedule">
               Booking details
             </Link>

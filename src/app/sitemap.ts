@@ -54,6 +54,7 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
     "src/app/schedule/page.tsx",
     "src/components/SchedulePage.tsx",
     "src/components/WinterSchedulePage.tsx",
+    "src/components/SchedulingCtaLink.tsx",
     "src/lib/site.ts",
   ],
   "/professional-grill-cleaning-repair-services-in-omaha-nebraska": [

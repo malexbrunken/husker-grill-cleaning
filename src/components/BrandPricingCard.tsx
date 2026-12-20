@@ -1,3 +1,4 @@
+import { SchedulingCtaLink } from "@/components/SchedulingCtaLink";
 import type { BrandPricingCardModel } from "@/lib/brand-pricing-card";
 import { grateSchedulingNote, site } from "@/lib/site";
 
@@ -57,14 +58,9 @@ export function BrandPricingCard({ model }: { model: BrandPricingCardModel }) {
       </div>
 
       <div className="bp-price-actions">
-        <a
-          className="btn-prestige"
-          href={site.bookingUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <SchedulingCtaLink className="btn-prestige">
           Book {model.brandName} service
-        </a>
+        </SchedulingCtaLink>
         <a className="btn-outline-light" href={`tel:${site.phoneTel}`}>
           Call {site.phoneDisplay}
         </a>
