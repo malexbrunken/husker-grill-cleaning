@@ -1,25 +1,36 @@
 import type { Metadata } from "next";
 import { SCHEDULE_FAQS, SchedulePage } from "@/components/SchedulePage";
 import { documentTitle } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { ONLINE_SCHEDULING_ENABLED, site } from "@/lib/site";
 
 const path = "/schedule";
-const title = documentTitle("Schedule Grill Cleaning");
-const description =
-  "Reserve your Husker Grill Cleaning appointment online via Housecall Pro, call (402) 672-6272, or email photos. No payment due today. No one needs to be home. Omaha & Lincoln.";
+const title = documentTitle(
+  ONLINE_SCHEDULING_ENABLED ? "Schedule Grill Cleaning" : "Winter Grill Scheduling",
+);
+const description = ONLINE_SCHEDULING_ENABLED
+  ? "Reserve your Husker Grill Cleaning appointment online via Housecall Pro, call (402) 672-6272, or email photos. No payment due today. No one needs to be home. Omaha & Lincoln."
+  : `Online scheduling is paused for winter. Call, text, or email Husker Grill Cleaning at ${site.phoneDisplay} or ${site.email}. Omaha and Lincoln metros.`;
 
 export const metadata: Metadata = {
   title: {
     absolute: title,
   },
   description,
-  keywords: [
-    "schedule grill cleaning",
-    "book grill cleaning Omaha",
-    "book grill cleaning Lincoln",
-    "Husker Grill Cleaning appointment",
-    "Housecall Pro grill cleaning",
-  ],
+  keywords: ONLINE_SCHEDULING_ENABLED
+    ? [
+        "schedule grill cleaning",
+        "book grill cleaning Omaha",
+        "book grill cleaning Lincoln",
+        "Husker Grill Cleaning appointment",
+        "Housecall Pro grill cleaning",
+      ]
+    : [
+        "schedule grill cleaning",
+        "winter grill cleaning Omaha",
+        "winter grill cleaning Lincoln",
+        "Husker Grill Cleaning appointment",
+        "call to schedule grill cleaning",
+      ],
   alternates: {
     canonical: path,
   },
@@ -66,11 +77,21 @@ function ScheduleJsonLd() {
       name: site.name,
       url: site.domain,
     },
-    potentialAction: {
-      "@type": "ReserveAction",
-      target: site.bookingUrl,
-      name: "Reserve My Appointment",
-    },
+    potentialAction: ONLINE_SCHEDULING_ENABLED
+      ? {
+          "@type": "ReserveAction",
+          target: site.bookingUrl,
+          name: "Reserve My Appointment",
+        }
+      : {
+          "@type": "CommunicateAction",
+          name: "Call, text, or email to schedule",
+          target: [
+            `tel:${site.phoneTel}`,
+            `sms:${site.phoneTel}`,
+            `mailto:${site.email}`,
+          ],
+        },
   };
 
   const breadcrumb = {

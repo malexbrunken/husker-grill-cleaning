@@ -69,6 +69,12 @@ export const site = {
   taxId: "15883655",
 } as const;
 
+/**
+ * Flip to true in the spring to restore the Housecall Pro booking page on /schedule.
+ * While false, /schedule asks visitors to call, text, or email.
+ */
+export const ONLINE_SCHEDULING_ENABLED = false;
+
 /** Single LocalBusiness node referenced across the site. */
 export const businessId = `${site.domain}/#business`;
 

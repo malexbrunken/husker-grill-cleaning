@@ -50,7 +50,12 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
     "src/app/what-does-grill-cleaning-include/page.tsx",
     "src/components/WhatGrillCleaningIncludesPage.tsx",
   ],
-  "/schedule": ["src/app/schedule/page.tsx", "src/components/SchedulePage.tsx"],
+  "/schedule": [
+    "src/app/schedule/page.tsx",
+    "src/components/SchedulePage.tsx",
+    "src/components/WinterSchedulePage.tsx",
+    "src/lib/site.ts",
+  ],
   "/professional-grill-cleaning-repair-services-in-omaha-nebraska": [
     "src/app/professional-grill-cleaning-repair-services-in-omaha-nebraska/page.tsx",
     "src/components/OmahaServicesPage.tsx",
