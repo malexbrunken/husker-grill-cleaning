@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 
 const serviceLinks = [
   { href: "/grill-repairs", label: "Grill Repairs" },
+  { href: "/gas-fireplace-cleaning", label: "Gas Fireplace Cleaning" },
   { href: "/pricing", label: "Pricing" },
   { href: "/multi-tenant-apartment-townhome-grill-cleaning", label: "Multi-Tenant Cleaning" },
   { href: "/schedule", label: "Schedule Service" },
