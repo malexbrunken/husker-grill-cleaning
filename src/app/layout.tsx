@@ -21,6 +21,7 @@ import "@/styles/schedule.css";
 import "@/styles/omaha-services.css";
 import "@/styles/service-area.css";
 import "@/styles/brand-page.css";
+import "@/styles/gas-fireplace-cleaning.css";
 
 const inter = Inter({
   variable: "--font-inter",

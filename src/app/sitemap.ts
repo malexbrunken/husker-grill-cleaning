@@ -10,6 +10,7 @@ const HIGH_PRIORITY = new Set([
   "/schedule",
   "/pricing",
   "/grill-repairs",
+  "/gas-fireplace-cleaning",
   "/organic-grill-cleaning-vs-deep-grill-cleaning",
   "/what-does-grill-cleaning-include",
   "/professional-grill-cleaning-repair-services-in-omaha-nebraska",
@@ -37,6 +38,10 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
   "/grill-repairs": [
     "src/app/grill-repairs/page.tsx",
     "src/components/GrillRepairsPage.tsx",
+  ],
+  "/gas-fireplace-cleaning": [
+    "src/app/gas-fireplace-cleaning/page.tsx",
+    "src/components/GasFireplaceCleaningPage.tsx",
   ],
   "/matthew-brunken-lincoln-ne": [
     "src/app/matthew-brunken-lincoln-ne/page.tsx",
@@ -144,6 +149,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/join-our-team",
     "/grill-repairs",
+    "/gas-fireplace-cleaning",
     "/matthew-brunken-lincoln-ne",
     "/organic-grill-cleaning-vs-deep-grill-cleaning",
     "/what-does-grill-cleaning-include",
