@@ -12,6 +12,7 @@ const serviceLinks = [
 ] as const;
 
 const learnLinks = [
+  { href: "/learn", label: "Learn" },
   { href: "/what-does-grill-cleaning-include", label: "What Grill Cleaning Includes" },
   {
     href: "/organic-grill-cleaning-vs-deep-grill-cleaning",
@@ -99,7 +100,7 @@ export function Footer() {
           <LinkColumn
             title="Learn"
             links={learnLinks}
-            note="A Learn hub is on the way. These guides are live now."
+            note="Fireplace and grill care guides."
           />
           <LinkColumn title="Company" links={companyLinks} />
         </div>

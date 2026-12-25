@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { LEARN_GUIDES } from "@/lib/learn-guides";
 import { site } from "@/lib/site";
 
 const CALL_HREF = `tel:${site.phoneTel}`;
@@ -97,6 +98,38 @@ export const GAS_FIREPLACE_FAQS = [
   },
 ] as const;
 
+function FaqGuideLink({ question }: { question: string }) {
+  if (question.startsWith("Why is my gas fireplace glass")) {
+    return (
+      <Link href="/learn/cloudy-gas-fireplace-glass-white-haze">
+        Why cloudy gas fireplace glass forms
+      </Link>
+    );
+  }
+  if (question.startsWith("Can I use Windex")) {
+    return (
+      <Link href="/learn/can-you-use-windex-on-fireplace-glass">
+        Can you use Windex on gas fireplace glass?
+      </Link>
+    );
+  }
+  if (question.startsWith("Do I need a chimney sweep")) {
+    return (
+      <Link href="/learn/do-gas-fireplaces-need-a-chimney-sweep">
+        Do gas fireplaces need a chimney sweep?
+      </Link>
+    );
+  }
+  if (question.startsWith("Why does my gas fireplace smell dusty")) {
+    return (
+      <Link href="/learn/gas-fireplace-smells-dusty-first-burn">
+        Why a gas fireplace smells dusty on the first burn
+      </Link>
+    );
+  }
+  return null;
+}
+
 function WinterActions() {
   return (
     <div className="gfp-actions">
@@ -169,7 +202,11 @@ export function GasFireplaceCleaningPage() {
             are the problems gas fireplace cleaning is built to fix. None of
             them require a chimney sweep, and none of them mean the fireplace
             has stopped working. They are the ordinary wear of a unit that
-            burns gas behind ceramic glass.
+            burns gas behind ceramic glass. See{" "}
+            <Link href="/learn/do-gas-fireplaces-need-a-chimney-sweep">
+              do gas fireplaces need a chimney sweep
+            </Link>{" "}
+            for the difference.
           </p>
 
           <div className="gfp-block">
@@ -188,7 +225,11 @@ export function GasFireplaceCleaningPage() {
               the interior and exterior with a non-ammonia fireplace glass
               cleaner. Homeowners often notice the difference before the logs
               are even reset, because the flame finally shows through a clear
-              pane instead of a milky one.
+              pane instead of a milky one. For how that white film forms, read{" "}
+              <Link href="/learn/cloudy-gas-fireplace-glass-white-haze">
+                why gas fireplace glass turns cloudy
+              </Link>
+              .
             </p>
             <h4>Why Windex and ammonia etch ceramic glass</h4>
             <p>
@@ -199,7 +240,11 @@ export function GasFireplaceCleaningPage() {
               with household glass spray can make the pane look worse by the
               next heating season. If the glass already looks permanently
               cloudy after an ammonia cleaner, tell us when you schedule so we
-              can set expectations before the visit.
+              can set expectations before the visit. The short answer is in{" "}
+              <Link href="/learn/can-you-use-windex-on-fireplace-glass">
+                can you use Windex on gas fireplace glass
+              </Link>
+              .
             </p>
             <h5>What a non-ammonia polish removes</h5>
             <p>
@@ -230,7 +275,12 @@ export function GasFireplaceCleaningPage() {
               lower compartment is part of every visit, including a gas
               fireplace refresh. We do not open gas valves or adjust the
               burner. We remove the loose debris that a household vacuum and a
-              quick wipe of the glass never reach.
+              quick wipe of the glass never reach. If the first burn smells
+              dusty, read{" "}
+              <Link href="/learn/gas-fireplace-smells-dusty-first-burn">
+                why a gas fireplace smells dusty on the first burn
+              </Link>
+              .
             </p>
           </div>
 
@@ -659,8 +709,30 @@ export function GasFireplaceCleaningPage() {
             {GAS_FIREPLACE_FAQS.map((item) => (
               <article key={item.q} className="gfp-faq-item">
                 <h3>{item.q}</h3>
-                <p>{item.a}</p>
+                <p>
+                  {item.a} <FaqGuideLink question={item.q} />
+                </p>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="gfp-section" aria-labelledby="gfp-guides-title">
+        <div className="gfp-inner">
+          <p className="eyebrow gold">Care guides</p>
+          <h2 id="gfp-guides-title">Gas Fireplace Care Guides</h2>
+          <p className="gfp-lede">
+            These guides answer the questions that usually come up before a
+            cleaning visit. The full set is on the{" "}
+            <Link href="/learn">Learn hub</Link>.
+          </p>
+          <div className="gfp-guide-grid">
+            {LEARN_GUIDES.map((guide) => (
+              <Link key={guide.href} href={guide.href} className="gfp-guide-card">
+                <strong>{guide.shortTitle}</strong>
+                <span>{guide.description}</span>
+              </Link>
             ))}
           </div>
         </div>

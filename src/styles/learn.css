@@ -1,0 +1,203 @@
+.learn-page,
+.learn-article {
+  background: #05070a;
+  color: #e2e8f0;
+}
+
+.learn-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 3.2rem 1.5rem 4rem;
+}
+
+.learn-breadcrumb {
+  color: #94a3b8;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 1.4rem;
+}
+
+.learn-breadcrumb a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.learn-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.learn-header h1,
+.learn-page h1,
+.learn-body h2,
+.learn-faq h2,
+.learn-related h2,
+.learn-cta h2,
+.learn-page h2 {
+  font-family: var(--font-playfair), Georgia, serif;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.learn-header h1,
+.learn-page h1 {
+  margin: 0.35rem 0 1rem;
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+}
+
+.learn-body h2,
+.learn-faq h2,
+.learn-related h2,
+.learn-cta h2,
+.learn-page h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+}
+
+.learn-body h3,
+.learn-faq h3 {
+  margin: 1.3rem 0 0.45rem;
+  color: #fff;
+  font-size: 1.12rem;
+}
+
+.learn-body h4 {
+  margin: 1rem 0 0.35rem;
+  color: #f0d78c;
+  font-size: 1.02rem;
+}
+
+.learn-body h5 {
+  margin: 0.85rem 0 0.3rem;
+  color: #e2e8f0;
+  font-size: 0.98rem;
+}
+
+.learn-body h6 {
+  margin: 0.7rem 0 0.25rem;
+  color: #d4af37;
+  font-size: 0.92rem;
+}
+
+.learn-body p,
+.learn-body li,
+.learn-faq p,
+.learn-cta p,
+.learn-page p,
+.learn-page li {
+  color: #94a3b8;
+  font-size: 1.04rem;
+  line-height: 1.75;
+}
+
+.learn-body p,
+.learn-faq p,
+.learn-cta p {
+  margin: 0 0 0.9rem;
+}
+
+.learn-body a,
+.learn-callout a,
+.learn-page a {
+  color: #d4af37;
+  font-weight: 700;
+}
+
+.learn-toc,
+.learn-callout,
+.learn-faq-item,
+.learn-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.learn-toc {
+  padding: 1rem 1.15rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.learn-toc p {
+  margin: 0 0 0.45rem;
+  color: #d4af37;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.learn-toc ol {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.learn-toc a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.learn-toc a:hover {
+  color: #f0d78c;
+}
+
+.learn-callout {
+  margin: 1.8rem 0;
+  padding: 1.15rem 1.2rem;
+  border-color: rgba(212, 175, 55, 0.35);
+  background: rgba(212, 175, 55, 0.08);
+}
+
+.learn-callout p {
+  margin: 0;
+  color: #e2e8f0;
+  line-height: 1.65;
+}
+
+.learn-faq-item {
+  padding: 1rem 1.1rem;
+  margin-top: 0.7rem;
+}
+
+.learn-faq-item h3 {
+  margin-top: 0;
+}
+
+.learn-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.learn-card {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+}
+
+.learn-card strong {
+  color: #fff;
+}
+
+.learn-card span {
+  color: #94a3b8;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.learn-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.learn-page-hero {
+  padding-bottom: 0.5rem;
+}
+
+@media (max-width: 700px) {
+  .learn-actions .btn-prestige,
+  .learn-actions .btn-outline-light {
+    width: 100%;
+  }
+}
