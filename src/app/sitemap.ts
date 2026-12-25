@@ -11,6 +11,7 @@ const HIGH_PRIORITY = new Set([
   "/pricing",
   "/grill-repairs",
   "/gas-fireplace-cleaning",
+  "/learn",
   "/organic-grill-cleaning-vs-deep-grill-cleaning",
   "/what-does-grill-cleaning-include",
   "/professional-grill-cleaning-repair-services-in-omaha-nebraska",
@@ -42,6 +43,23 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
   "/gas-fireplace-cleaning": [
     "src/app/gas-fireplace-cleaning/page.tsx",
     "src/components/GasFireplaceCleaningPage.tsx",
+  ],
+  "/learn": ["src/app/learn/page.tsx", "src/lib/learn-guides.ts"],
+  "/learn/cloudy-gas-fireplace-glass-white-haze": [
+    "src/app/learn/cloudy-gas-fireplace-glass-white-haze/page.tsx",
+    "src/components/learn/CloudyGlassArticle.tsx",
+  ],
+  "/learn/can-you-use-windex-on-fireplace-glass": [
+    "src/app/learn/can-you-use-windex-on-fireplace-glass/page.tsx",
+    "src/components/learn/WindexArticle.tsx",
+  ],
+  "/learn/do-gas-fireplaces-need-a-chimney-sweep": [
+    "src/app/learn/do-gas-fireplaces-need-a-chimney-sweep/page.tsx",
+    "src/components/learn/ChimneySweepArticle.tsx",
+  ],
+  "/learn/gas-fireplace-smells-dusty-first-burn": [
+    "src/app/learn/gas-fireplace-smells-dusty-first-burn/page.tsx",
+    "src/components/learn/DustyBurnArticle.tsx",
   ],
   "/matthew-brunken-lincoln-ne": [
     "src/app/matthew-brunken-lincoln-ne/page.tsx",
@@ -150,6 +168,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/join-our-team",
     "/grill-repairs",
     "/gas-fireplace-cleaning",
+    "/learn",
+    "/learn/cloudy-gas-fireplace-glass-white-haze",
+    "/learn/can-you-use-windex-on-fireplace-glass",
+    "/learn/do-gas-fireplaces-need-a-chimney-sweep",
+    "/learn/gas-fireplace-smells-dusty-first-burn",
     "/matthew-brunken-lincoln-ne",
     "/organic-grill-cleaning-vs-deep-grill-cleaning",
     "/what-does-grill-cleaning-include",
