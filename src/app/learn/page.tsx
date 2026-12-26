@@ -5,7 +5,7 @@ import { LEARN_GUIDES } from "@/lib/learn-guides";
 const path = "/learn";
 const title = "Gas Fireplace Care Guides | Husker Grill Cleaning";
 const description =
-  "Gas fireplace care guides for cloudy glass, Windex, chimney sweeps, and the dusty first-burn smell. Serving Lincoln and Omaha.";
+  "Gas fireplace care guides for cleaning frequency, cloudy glass, glowing embers, firebox paint, Windex, chimney sweeps, and the dusty first burn. Serving Lincoln and Omaha.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -40,8 +40,9 @@ export default function LearnIndexPage() {
         <h1>Gas Fireplace Care Guides</h1>
         <p>
           These guides cover the questions that come up before a cleaning
-          visit: cloudy glass, household cleaners, chimney sweeps, and the
-          dusty first burn. For packages and pricing, see{" "}
+          visit: how often to clean, cloudy glass, glowing embers, firebox
+          paint, household cleaners, chimney sweeps, and the dusty first burn.
+          For packages and pricing, see{" "}
           <Link href="/gas-fireplace-cleaning">gas fireplace cleaning</Link>.
         </p>
         <div className="learn-card-grid">

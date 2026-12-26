@@ -112,6 +112,93 @@
   margin-top: 0.9rem;
 }
 
+.gfp-package .gfp-price {
+  margin: 0.15rem 0 0.75rem;
+  color: #f0d78c;
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: clamp(2.1rem, 4vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.gfp-package .gfp-price small {
+  color: #d4af37;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.gfp-addon-list {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.gfp-addon-list li {
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  color: #e2e8f0;
+}
+
+.gfp-addon-list strong {
+  color: #f0d78c;
+}
+
+.gfp-accordion {
+  margin-top: 0.7rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 0 1rem;
+}
+
+.gfp-accordion summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 0;
+}
+
+.gfp-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.gfp-accordion summary::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #d4af37;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.gfp-accordion[open] summary::after {
+  content: "–";
+}
+
+.gfp-accordion summary h3 {
+  margin: 0;
+}
+
+.gfp-accordion p,
+.gfp-accordion ul {
+  margin: 0 0 0.9rem;
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
 .gfp-block h3,
 .gfp-package h3,
 .gfp-addons h3,

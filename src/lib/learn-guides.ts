@@ -41,6 +41,40 @@ export const LEARN_GUIDES = [
       "Why a gas fireplace smells like burning dust on the first burn, and when a rotten-egg smell means call the gas utility.",
     keyword: "gas fireplace smells like burning dust",
   },
+  {
+    slug: "how-often-to-clean-a-gas-fireplace",
+    href: "/learn/how-often-to-clean-a-gas-fireplace",
+    title: "How Often Should You Clean a Gas Fireplace in Nebraska?",
+    seoTitle: "How Often Should You Clean a Gas Fireplace in Nebraska?",
+    shortTitle: "How often to clean a gas fireplace",
+    description:
+      "How often should you clean a gas fireplace in Nebraska? Most homes do well with a yearly refresh before winter.",
+    keyword: "how often should you clean a gas fireplace",
+  },
+  {
+    slug: "glowing-embers-rockwool-gas-fireplace",
+    href: "/learn/glowing-embers-rockwool-gas-fireplace",
+    title:
+      "Gas Fireplace Glowing Embers (Rockwool): Why They Dull & How Refreshing Them Changes the Flame",
+    seoTitle:
+      "Gas Fireplace Glowing Embers Replacement: Why Rockwool Dulls & How a Refresh Changes the Flame",
+    shortTitle: "Gas fireplace glowing embers",
+    description:
+      "Gas fireplace glowing embers replacement: why rockwool dulls, and how fresh ember wool changes the flame.",
+    keyword: "gas fireplace glowing embers replacement",
+  },
+  {
+    slug: "repainting-gas-fireplace-firebox-interior",
+    href: "/learn/repainting-gas-fireplace-firebox-interior",
+    title:
+      "Can You Paint the Inside of a Gas Fireplace? High-Temp Firebox Restoration Explained",
+    seoTitle:
+      "Can You Paint Inside of Gas Fireplace? High-Temp Firebox Restoration Explained",
+    shortTitle: "Paint the inside of a gas fireplace",
+    description:
+      "Can you paint inside of gas fireplace walls? High-temp firebox restoration explained for worn metal panels.",
+    keyword: "paint inside of gas fireplace",
+  },
 ] as const;
 
 export type LearnGuide = (typeof LEARN_GUIDES)[number];

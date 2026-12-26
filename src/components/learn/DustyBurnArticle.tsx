@@ -83,8 +83,12 @@ export function DustyBurnArticle() {
       </p>
       <p>
         Opening a window can make one evening more comfortable. It does not
-        empty the blower compartment. If you are also wondering whether this
-        is a chimney job, read{" "}
+        empty the blower compartment. A yearly cleaning is the usual way to
+        keep that first-burn smell from coming back. See{" "}
+        <Link href="/learn/how-often-to-clean-a-gas-fireplace">
+          how often should you clean a gas fireplace
+        </Link>
+        . If you are also wondering whether this is a chimney job, read{" "}
         <Link href="/learn/do-gas-fireplaces-need-a-chimney-sweep">
           do gas fireplaces need a chimney sweep
         </Link>
