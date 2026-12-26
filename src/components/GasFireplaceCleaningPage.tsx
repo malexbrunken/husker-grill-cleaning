@@ -141,6 +141,13 @@ function FaqGuideLink({ question }: { question: string }) {
       </Link>
     );
   }
+  if (question.startsWith("What if my gas fireplace won't turn on")) {
+    return (
+      <Link href="/learn/gas-fireplace-cleaning-vs-licensed-repair">
+        Gas fireplace cleaning vs licensed repair
+      </Link>
+    );
+  }
   return null;
 }
 
@@ -379,7 +386,11 @@ export function GasFireplaceCleaningPage() {
               Ceramic gas logs sit in a manufacturer layout so the flame burns
               cleanly. A bumped log can leave black soot, which then marks the
               glass. Gas log cleaning is a gentle dry brush and a reset to that
-              layout before the test fire.
+              layout before the test fire. Read{" "}
+              <Link href="/learn/gas-fireplace-log-placement-soot">
+                why misaligned logs cause black soot
+              </Link>
+              .
             </p>
           </details>
 
@@ -493,7 +504,12 @@ export function GasFireplaceCleaningPage() {
             <p>
               Logs go back in the manufacturer layout, the glass and screen are
               reinstalled, and we run a basic on/off test fire. The test fire
-              is not a gas-pressure test and it is not a repair.
+              is not a gas-pressure test and it is not a repair. If soot was
+              the reason for the visit, see{" "}
+              <Link href="/learn/gas-fireplace-log-placement-soot">
+                gas fireplace log placement and soot
+              </Link>
+              .
             </p>
           </details>
         </div>
@@ -505,7 +521,16 @@ export function GasFireplaceCleaningPage() {
           <h2 id="gfp-scope-title">Scope &amp; Supported Brands</h2>
           <p className="gfp-lede">
             Working direct-vent and vented gas fireplaces only. No gas-line
-            work, valve or mechanical repairs, or wood chimney sweeping.
+            work, valve or mechanical repairs, or wood chimney sweeping. If you
+            are not sure which unit you have, read{" "}
+            <Link href="/learn/direct-vent-vs-vented-gas-logs-cleaning">
+              direct-vent gas fireplaces vs vented gas logs
+            </Link>
+            . If the fireplace will not light, see{" "}
+            <Link href="/learn/gas-fireplace-cleaning-vs-licensed-repair">
+              gas fireplace cleaning vs licensed repair
+            </Link>
+            .
           </p>
 
           <details className="gfp-accordion">
@@ -582,8 +607,8 @@ export function GasFireplaceCleaningPage() {
           <p className="eyebrow gold">Care guides</p>
           <h2 id="gfp-guides-title">Gas Fireplace Care Guides</h2>
           <p className="gfp-lede">
-            Seven live guides. The full set is on the{" "}
-            <Link href="/learn">Learn hub</Link>.
+            Ten live guides. The full set is on the{" "}
+            <Link href="/learn/fireplace">Learn hub</Link>.
           </p>
           <div className="gfp-guide-grid">
             {LEARN_GUIDES.map((guide) => (

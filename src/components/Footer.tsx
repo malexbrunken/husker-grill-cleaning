@@ -12,7 +12,7 @@ const serviceLinks = [
 ] as const;
 
 const learnLinks = [
-  { href: "/learn", label: "Learn" },
+  { href: "/learn/fireplace", label: "Learn" },
   { href: "/what-does-grill-cleaning-include", label: "What Grill Cleaning Includes" },
   {
     href: "/organic-grill-cleaning-vs-deep-grill-cleaning",
