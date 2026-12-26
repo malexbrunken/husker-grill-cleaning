@@ -145,7 +145,12 @@ export function CloudyGlassArticle() {
       <p>
         We clean working gas fireplaces only. If the unit will not light or
         stay lit, a licensed gas technician should look at it first. We serve
-        the Lincoln and Omaha metros.
+        the Lincoln and Omaha metros. If the ember bed also looks gray, fresh
+        wool is part of the same refresh. See{" "}
+        <Link href="/learn/glowing-embers-rockwool-gas-fireplace">
+          gas fireplace glowing embers replacement
+        </Link>
+        .
       </p>
     </LearnArticleLayout>
   );

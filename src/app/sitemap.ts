@@ -61,6 +61,18 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
     "src/app/learn/gas-fireplace-smells-dusty-first-burn/page.tsx",
     "src/components/learn/DustyBurnArticle.tsx",
   ],
+  "/learn/how-often-to-clean-a-gas-fireplace": [
+    "src/app/learn/how-often-to-clean-a-gas-fireplace/page.tsx",
+    "src/components/learn/HowOftenArticle.tsx",
+  ],
+  "/learn/glowing-embers-rockwool-gas-fireplace": [
+    "src/app/learn/glowing-embers-rockwool-gas-fireplace/page.tsx",
+    "src/components/learn/RockwoolArticle.tsx",
+  ],
+  "/learn/repainting-gas-fireplace-firebox-interior": [
+    "src/app/learn/repainting-gas-fireplace-firebox-interior/page.tsx",
+    "src/components/learn/FireboxPaintArticle.tsx",
+  ],
   "/matthew-brunken-lincoln-ne": [
     "src/app/matthew-brunken-lincoln-ne/page.tsx",
     "src/components/MatthewBrunkenPage.tsx",
@@ -173,6 +185,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/learn/can-you-use-windex-on-fireplace-glass",
     "/learn/do-gas-fireplaces-need-a-chimney-sweep",
     "/learn/gas-fireplace-smells-dusty-first-burn",
+    "/learn/how-often-to-clean-a-gas-fireplace",
+    "/learn/glowing-embers-rockwool-gas-fireplace",
+    "/learn/repainting-gas-fireplace-firebox-interior",
     "/matthew-brunken-lincoln-ne",
     "/organic-grill-cleaning-vs-deep-grill-cleaning",
     "/what-does-grill-cleaning-include",

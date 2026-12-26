@@ -221,6 +221,7 @@ export function formatPlace(city: string, region: string): string {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/see-our-work", label: "See Our Work" },
+  { href: "/gas-fireplace-cleaning", label: "Fireplace" },
   { href: "/pricing", label: "Pricing" },
   {
     href: "/multi-tenant-apartment-townhome-grill-cleaning",
