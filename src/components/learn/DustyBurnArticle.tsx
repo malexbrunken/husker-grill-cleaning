@@ -88,6 +88,10 @@ export function DustyBurnArticle() {
         <Link href="/learn/how-often-to-clean-a-gas-fireplace">
           how often should you clean a gas fireplace
         </Link>
+        . If the fireplace will not stay lit, read{" "}
+        <Link href="/learn/gas-fireplace-cleaning-vs-licensed-repair">
+          gas fireplace cleaning vs licensed repair
+        </Link>
         . If you are also wondering whether this is a chimney job, read{" "}
         <Link href="/learn/do-gas-fireplaces-need-a-chimney-sweep">
           do gas fireplaces need a chimney sweep

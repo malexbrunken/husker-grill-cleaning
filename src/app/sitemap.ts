@@ -11,7 +11,7 @@ const HIGH_PRIORITY = new Set([
   "/pricing",
   "/grill-repairs",
   "/gas-fireplace-cleaning",
-  "/learn",
+  "/learn/fireplace",
   "/organic-grill-cleaning-vs-deep-grill-cleaning",
   "/what-does-grill-cleaning-include",
   "/professional-grill-cleaning-repair-services-in-omaha-nebraska",
@@ -44,7 +44,7 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
     "src/app/gas-fireplace-cleaning/page.tsx",
     "src/components/GasFireplaceCleaningPage.tsx",
   ],
-  "/learn": ["src/app/learn/page.tsx", "src/lib/learn-guides.ts"],
+  "/learn/fireplace": ["src/app/learn/fireplace/page.tsx", "src/lib/learn-guides.ts"],
   "/learn/cloudy-gas-fireplace-glass-white-haze": [
     "src/app/learn/cloudy-gas-fireplace-glass-white-haze/page.tsx",
     "src/components/learn/CloudyGlassArticle.tsx",
@@ -72,6 +72,18 @@ const PAGE_SOURCES: Record<string, readonly string[]> = {
   "/learn/repainting-gas-fireplace-firebox-interior": [
     "src/app/learn/repainting-gas-fireplace-firebox-interior/page.tsx",
     "src/components/learn/FireboxPaintArticle.tsx",
+  ],
+  "/learn/gas-fireplace-log-placement-soot": [
+    "src/app/learn/gas-fireplace-log-placement-soot/page.tsx",
+    "src/components/learn/LogSootArticle.tsx",
+  ],
+  "/learn/direct-vent-vs-vented-gas-logs-cleaning": [
+    "src/app/learn/direct-vent-vs-vented-gas-logs-cleaning/page.tsx",
+    "src/components/learn/VentTypeArticle.tsx",
+  ],
+  "/learn/gas-fireplace-cleaning-vs-licensed-repair": [
+    "src/app/learn/gas-fireplace-cleaning-vs-licensed-repair/page.tsx",
+    "src/components/learn/CleaningVsRepairArticle.tsx",
   ],
   "/matthew-brunken-lincoln-ne": [
     "src/app/matthew-brunken-lincoln-ne/page.tsx",
@@ -180,7 +192,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/join-our-team",
     "/grill-repairs",
     "/gas-fireplace-cleaning",
-    "/learn",
+    "/learn/fireplace",
     "/learn/cloudy-gas-fireplace-glass-white-haze",
     "/learn/can-you-use-windex-on-fireplace-glass",
     "/learn/do-gas-fireplaces-need-a-chimney-sweep",
@@ -188,6 +200,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/learn/how-often-to-clean-a-gas-fireplace",
     "/learn/glowing-embers-rockwool-gas-fireplace",
     "/learn/repainting-gas-fireplace-firebox-interior",
+    "/learn/gas-fireplace-log-placement-soot",
+    "/learn/direct-vent-vs-vented-gas-logs-cleaning",
+    "/learn/gas-fireplace-cleaning-vs-licensed-repair",
     "/matthew-brunken-lincoln-ne",
     "/organic-grill-cleaning-vs-deep-grill-cleaning",
     "/what-does-grill-cleaning-include",

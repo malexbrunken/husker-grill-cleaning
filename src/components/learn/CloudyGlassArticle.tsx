@@ -150,6 +150,10 @@ export function CloudyGlassArticle() {
         <Link href="/learn/glowing-embers-rockwool-gas-fireplace">
           gas fireplace glowing embers replacement
         </Link>
+        . If the marks on the glass are black rather than white, read{" "}
+        <Link href="/learn/gas-fireplace-log-placement-soot">
+          why misaligned logs cause black soot
+        </Link>
         .
       </p>
     </LearnArticleLayout>

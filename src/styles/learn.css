@@ -195,6 +195,14 @@
   padding-bottom: 0.5rem;
 }
 
+.learn-topic {
+  margin-top: 1.6rem;
+}
+
+.learn-topic h2 {
+  margin-bottom: 0.7rem;
+}
+
 @media (max-width: 700px) {
   .learn-actions .btn-prestige,
   .learn-actions .btn-outline-light {

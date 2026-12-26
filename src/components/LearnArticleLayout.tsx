@@ -38,7 +38,7 @@ export function LearnArticleLayout({
         <nav className="learn-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
           <span aria-hidden="true"> &gt; </span>
-          <Link href="/learn">Learn</Link>
+          <Link href="/learn/fireplace">Learn</Link>
           <span aria-hidden="true"> &gt; </span>
           <span>{title}</span>
         </nav>
@@ -173,7 +173,7 @@ export function LearnJsonLd({
         "@type": "ListItem",
         position: 2,
         name: "Learn",
-        item: "https://huskergrillcleaning.com/learn",
+        item: "https://huskergrillcleaning.com/learn/fireplace",
       },
       {
         "@type": "ListItem",

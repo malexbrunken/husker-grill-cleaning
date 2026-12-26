@@ -21,6 +21,11 @@ const nextConfig: NextConfig = {
         destination: "/schedule",
         permanent: true,
       },
+      {
+        source: "/learn",
+        destination: "/learn/fireplace",
+        permanent: true,
+      },
     ];
   },
 };
